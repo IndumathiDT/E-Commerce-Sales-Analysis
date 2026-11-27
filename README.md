@@ -1,6 +1,5 @@
 # E-Commerce Sales Dashboard
 
-## Project Link
 
 
 ## Dashboard View
@@ -24,14 +23,6 @@ This project features an interactive Power BI dashboard built to analyze e-comme
   - **Sales by Payment Mode**: Distribution of sales across different payment methods.
   - **Profit by Sub-Category**: Granular profitability breakdown across product sub-categories.
 
-## Dataset
-- **Dataset Link**:
-
-## Dashboard Access
-- **Power BI Dashboard**:
-- 
-## LinkedIn
-- **Check it out on LinkedIn**: 
 
 ## Technologies Used
 - **Power BI**: Interactive data visualization and dashboard design
