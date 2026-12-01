@@ -9,7 +9,6 @@ An interactive Power BI dashboard analysing a full year (Jan to Dec 2018) of UK 
 ## Table of Contents
 
 - [Project Overview](#project-overview)
-- [Dashboard View](#dashboard-view)
 - [Business Questions](#business-questions)
 - [Dataset](#dataset)
 - [Data Model](#data-model)
