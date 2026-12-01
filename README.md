@@ -29,12 +29,6 @@ This project turns two raw CSV files into a decision-ready sales dashboard. It c
 
 ---
 
-## Dashboard View
-
-![UK E-Commerce Sales Dashboard](https://github.com/IndumathiDT/E-Commerce-Sales-Analysis/blob/main/UK_Ecommerce_Sales_Dashboard.png)
-
----
-
 **Scope at a glance**
 
 | | |
